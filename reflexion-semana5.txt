@@ -1,0 +1,9 @@
+Las APIs permiten la comunicación entre diferentes sistemas de forma organizada.
+En una comunidad ayudan a compartir información en tiempo real.
+Los usuarios pueden enviar reportes desde aplicaciones web o móviles.
+Esto facilita la detección de problemas en la ciudad.
+También permite que las autoridades respondan más rápido.
+Las APIs estructuran la información de manera eficiente.
+Son fundamentales en el desarrollo de aplicaciones modernas.
+Mejoran la interacción entre usuarios y sistemas.
+En general, hacen que la tecnología sea más útil para la sociedad.
